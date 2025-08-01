@@ -1,0 +1,14 @@
+.bg-container{
+    height:100vh;
+    background-color : #FF0000;
+    width : 100vw;
+    padding:10px;
+}
+
+.text{
+    margin:10px;
+    background-color: black;
+    padding:10px;
+    font-weight: bold;
+    color :white;
+}
